@@ -35,6 +35,10 @@
 | 桌面框架 | Tauri 2 (Rust) |
 | 插件 | global-shortcut, single-instance, autostart |
 
+## 已发行文件
+
+[在这里](https://github.com/Goblinsscholar/Where-you-go/releases/tag/v0.1.0)
+
 ## 开发
 
 ```bash
